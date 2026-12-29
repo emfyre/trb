@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech Risk Board</title>
+<meta name="claude:search" content="Home page for two public dashboards: one tracking AI risk cases worldwide and one tracking cyber incidents and data breaches in Singapore. Visitors pick a dashboard from two large clickable cards. Light, plain style with a serif title, like a simple portal or landing page.">
+<meta name="description" content="Two public dashboards: AI risk and cyber watch (worldwide) and Singapore Cyber and Data Breach Watch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#f9f8f5,#161616);--card:light-dark(#ffffff,#1f1f1f);--line:light-dark(#e4e1da,#333);
+ --ink:light-dark(#1c1c1c,#ededed);--soft:light-dark(#5c5a55,#a8a8a8);
+ --ai:light-dark(#6b46c1,#a387e8);--sg:light-dark(#c4623f,#e0805c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}
+main,footer{width:100%;max-width:1100px;margin:0 auto;padding:0 20px}
+header{padding:72px 0 36px}
+h1{font:400 clamp(36px,6vw,52px)/1.05 Georgia,"Times New Roman",serif;margin:0 0 14px}
+header p{margin:0;color:var(--soft);max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;padding-bottom:56px}
+a.card{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;color:inherit;text-decoration:none;border-top:6px solid var(--c);transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgb(0 0 0/.08)}
+a.card:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.tag{font-size:14px;font-weight:600;color:var(--c)}
+a.card h2{font:400 28px/1.15 Georgia,"Times New Roman",serif;margin:0;min-height:2.3em;display:flex;align-items:flex-end;text-wrap:balance}
+a.card p{margin:0;color:var(--soft)}
+.go{margin-top:auto;padding-top:12px;font-weight:600;color:var(--c)}
+.ai{--c:var(--ai)}.sg{--c:var(--sg)}
+footer{margin-top:auto;padding-bottom:32px;font-size:14px;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+ <header>
+  <h1>Tech Risk Board</h1>
+  <p>Two dashboards on cyber and AI risk in 2026, built from public reports, company notices and regulator statements.</p>
+ </header>
+ <div class="grid">
+  <a class="card ai" href="https://airisk.techriskboard.com/">
+   <span class="tag">Worldwide</span>
+   <h2>AI Risk and Cyber Watch</h2>
+   <p>Cases where AI was used in an attack, went rogue or was hijacked, or failed, with filters by sector, region and how sure the AI link is.</p>
+   <span class="go">Open dashboard →</span>
+  </a>
+  <a class="card sg" href="https://sgcyber.techriskboard.com/">
+   <span class="tag">Singapore</span>
+   <h2>Singapore Cyber and Data Breach Watch</h2>
+   <p>Cyber incidents and data breaches involving Singapore organisations, with filters by sector, attack type and month.</p>
+   <span class="go">Open dashboard →</span>
+  </a>
+ </div>
+</main>
+<footer>A personal project. Each dashboard lists its sources and how it counts cases.</footer>
+</body>
+</html>
